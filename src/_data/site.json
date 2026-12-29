@@ -12,6 +12,7 @@
     "registry": "registry@molosserinternational.org",
     "ethics": "ethics@molosserinternational.org"
   },
+  "turnstileSiteKey": "0x4AAAAAAHH_WGmOdlXizkBU",
   "phone": "[PHONE]",
   "hours": "[Hours, e.g. Mon–Fri, 9am–5pm ET]",
   "social": [],

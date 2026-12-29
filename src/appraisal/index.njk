@@ -23,7 +23,7 @@ lead: No papers? Your dog can still join the MIA registry. An MIA appraiser eval
       {%- if e.signupUrl %}
       <a class="button" href="{{ e.signupUrl }}">Sign up</a>
       {%- else %}
-      <span class="button button--disabled" aria-disabled="true">Sign-up opens soon</span>
+      <a class="button" href="/contact/?event={{ e.date }}">Request a spot</a>
       {%- endif %}
     </li>
     {%- endfor %}

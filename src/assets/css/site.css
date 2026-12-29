@@ -256,6 +256,8 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .form label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
 .form input, .form select, .form textarea { font: inherit; font-size: 16px; font-weight: 400; padding: 12px 14px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--white); min-height: 48px; }
 .form .button { align-self: flex-start; cursor: pointer; }
+.form .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.form .cf-turnstile { min-height: 65px; }
 .form .button:disabled { opacity: 0.55; cursor: default; }
 
 /* ---------- Code of Ethics ---------- */

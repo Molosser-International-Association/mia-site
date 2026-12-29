@@ -54,3 +54,15 @@ The site runs as a Cloudflare Worker serving static assets (`wrangler.jsonc`).
 - **Secrets** (in the `production` environment, never in the repo):
   `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, this account only) and `CLOUDFLARE_ACCOUNT_ID`.
 - **Manual deploy** from your machine, if ever needed: `npx wrangler login`, then `npm run deploy`.
+
+## Contact form
+
+`worker/index.js` runs only for `/api/*`; every other URL is a static page.
+`POST /api/contact` checks Cloudflare Turnstile, validates the fields and emails the message
+to the MIA inbox. Nothing is stored.
+
+- **Turnstile site key** (public): `turnstileSiteKey` in `src/_data/site.json`.
+- **Worker secrets** (Cloudflare dashboard, kept across deploys): `TURNSTILE_SECRET` and `CONTACT_TO`.
+- `CONTACT_TO` must be a verified destination address in Email Routing.
+- If the form lands on `/contact/error/`, the Worker's logs say why.
+- "Request a spot" links use `/contact/?event=YYYY-MM-DD` to pre-select an event.
