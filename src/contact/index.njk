@@ -5,14 +5,13 @@ description: Contact the Molosser International Association about registration, 
 lead: Questions about registration, appraisals or a registered dog? Send us a message and we'll reply within [N] business days.
 ---
 <div class="contact">
-  {#- The form posts nowhere yet. Step 4 adds a Worker endpoint with Turnstile spam protection. #}
-  <form class="card form" action="#" method="post">
+  <form class="card form" action="/api/contact" method="post">
     <div class="form-row">
-      <label>Name<input name="name" type="text" autocomplete="name" required></label>
-      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Name<input name="name" type="text" autocomplete="name" maxlength="100" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="200" required></label>
     </div>
     <label>Topic
-      <select name="topic">
+      <select name="topic" id="topic">
         <option>Registration</option>
         <option>Appraisal events</option>
         <option>Verifying a dog</option>
@@ -20,10 +19,21 @@ lead: Questions about registration, appraisals or a registered dog? Send us a me
         <option>Other</option>
       </select>
     </label>
-    <label>Registration number <span class="muted">(optional)</span><input name="registration" type="text" placeholder="MIA-BB-00000"></label>
-    <label>Message<textarea name="message" rows="6" required></textarea></label>
-    <button class="button" type="submit" disabled>Send message</button>
-    <p class="muted small">The form goes live soon. Until then, email <a href="mailto:{{ site.email.info }}">{{ site.email.info }}</a>.</p>
+    <label>Appraisal event <span class="muted">(if requesting a spot)</span>
+      <select name="event" id="event">
+        <option value="">None</option>
+        {%- for e in events %}
+        <option value="{{ e.state }}, {{ e.date | longDate }}" data-date="{{ e.date }}">{{ e.state }} · {{ e.date | longDate }}</option>
+        {%- endfor %}
+      </select>
+    </label>
+    <label>Registration number <span class="muted">(optional)</span><input name="registration" type="text" maxlength="40" placeholder="MIA-BB-00000"></label>
+    <label>Message<textarea name="message" rows="6" maxlength="5000" required></textarea></label>
+    {#- Honeypot: hidden from people; bots that fill it in are silently dropped. #}
+    <div class="hp" aria-hidden="true"><label>Company<input name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <div class="cf-turnstile" data-sitekey="{{ site.turnstileSiteKey }}"></div>
+    <button class="button" type="submit">Send message</button>
+    <p class="muted small">We only use your details to reply. See our <a href="/privacy/">privacy note</a>.</p>
   </form>
 
   <aside class="contact-aside">
@@ -33,3 +43,5 @@ lead: Questions about registration, appraisals or a registered dog? Send us a me
     <p class="note">Reporting an ethics concern? Email <a href="mailto:{{ site.email.ethics }}">{{ site.email.ethics }}</a>, and see how complaints are handled in the <a href="/code-of-ethics/">Code of Ethics</a>.</p>
   </aside>
 </div>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="/assets/js/contact.js" defer></script>

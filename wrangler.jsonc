@@ -1,13 +1,27 @@
 {
-  // Cloudflare Worker that serves the Eleventy build as static assets.
+  // Cloudflare Worker: serves the Eleventy build as static assets,
+  // and runs worker/index.js only for /api/* (the contact form).
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "mia-site",
+  "main": "worker/index.js",
   "compatibility_date": "2026-11-15",
   "assets": {
     "directory": "./_site",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/api/*"]
   },
+  // Sends contact-form messages, only from the address below. The recipient is the
+  // CONTACT_TO secret, so the inbox address never appears in this public repo.
+  "send_email": [
+    { "name": "CONTACT_EMAIL", "allowed_sender_addresses": ["noreply@molosserinternational.org"] }
+  ],
+  "vars": { "CONTACT_FROM": "noreply@molosserinternational.org" },
+  // Secrets, set in the Cloudflare dashboard and never committed:
+  //   TURNSTILE_SECRET  the Turnstile widget's secret key
+  //   CONTACT_TO        the verified MIA inbox that receives form messages
+  "observability": { "enabled": true },
   // Free *.workers.dev test address. Turn off once the real domain is connected.
   "workers_dev": true
 }
