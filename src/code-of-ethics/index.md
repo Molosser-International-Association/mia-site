@@ -24,12 +24,12 @@ sections:
 
 The Molosser International Association (MIA) exists to keep honest, verifiable records of molosser breeds. This code sets the standard of conduct for everyone who uses the registry, and explains how MIA handles complaints.
 
-The code applies to anyone who registers a dog or litter, applies for registration, transfers a dog, or attends an MIA appraisal. MIA has no paid membership; registration privileges are what MIA can grant, limit or withdraw.
+The code applies to anyone who registers a dog or litter, applies for registration, transfers a dog, or attends an MIA confirmation. MIA has no paid membership; registration privileges are what MIA can grant, limit or withdraw.
 
 ## 2. Definitions
 
 - **Participant:** anyone this code applies to under section 1.
-- **Registration privileges:** the right to register dogs and litters, transfer dogs, order pedigrees and attend appraisals.
+- **Registration privileges:** the right to register dogs and litters, transfer dogs, order pedigrees and attend confirmations.
 - **Ethics committee:** the people MIA appoints to review complaints, at least [3] people.
 - **Complainant:** the person who files a complaint.
 - **Respondent:** the participant the complaint is about.
@@ -65,7 +65,7 @@ Any of the following can lead to penalties under section 8.
 
 **Dishonesty**
 
-- Giving false information on any MIA application, form or appraisal
+- Giving false information on any MIA application, form or confirmation
 - Forging, altering or misusing an MIA certificate, registration slip or signature
 - Registering a dog as another dog, or a mixed-breed dog as purebred
 - Misstating a dog's parentage, registration status or health results
@@ -73,8 +73,8 @@ Any of the following can lead to penalties under section 8.
 
 **Conduct toward MIA**
 
-- Threatening, harassing or abusing MIA appraisers, staff or other participants
-- Trying to influence an appraisal or complaint through gifts, pressure or deception
+- Threatening, harassing or abusing MIA evaluators, staff or other participants
+- Trying to influence a confirmation or complaint through gifts, pressure or deception
 - Breaking a penalty MIA has already imposed
 
 ## 6. Reporting a concern
@@ -108,7 +108,7 @@ The committee chooses a penalty that fits the breach, from least to most serious
 | Written warning | Kept on the participant's record |
 | Correction | Records fixed at the participant's cost, for example a DNA parentage test |
 | Fine | [$ amount or range] |
-| Suspension | No registrations, transfers or appraisals for a set period |
+| Suspension | No registrations, transfers or confirmations for a set period |
 | Registration action | Affected registrations marked under review, changed or cancelled |
 | Permanent ban | Registration privileges withdrawn for good; no new registrations from that kennel |
 
@@ -120,7 +120,7 @@ Either side may appeal once, in writing, within [30] days of the decision. An ap
 
 ## 10. Conflicts of interest
 
-Anyone involved in a complaint or appraisal must step aside when they, their family or their kennel has a stake in the outcome, including:
+Anyone involved in a complaint or confirmation must step aside when they, their family or their kennel has a stake in the outcome, including:
 
 - dogs they bred, own or co-own, or dogs from their bloodlines
 - a buyer, seller or business partner of theirs

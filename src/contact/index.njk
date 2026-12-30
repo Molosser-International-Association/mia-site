@@ -1,8 +1,8 @@
 ---
 layout: layouts/page.njk
 title: Contact
-description: Contact the Molosser International Association about registration, appraisals or a registered dog.
-lead: Questions about registration, appraisals or a registered dog? Send us a message and we'll reply within [N] business days.
+description: Contact the Molosser International Association about registration, confirmations or a registered dog.
+lead: Questions about registration, confirmations or a registered dog? Send us a message and we'll get back to you as soon as possible.
 ---
 <div class="contact">
   <form class="card form" action="/api/contact" method="post">
@@ -13,13 +13,13 @@ lead: Questions about registration, appraisals or a registered dog? Send us a me
     <label>Topic
       <select name="topic" id="topic">
         <option>Registration</option>
-        <option>Appraisal events</option>
+        <option>Confirmation events</option>
         <option>Verifying a dog</option>
         <option>Ethics concern</option>
         <option>Other</option>
       </select>
     </label>
-    <label>Appraisal event <span class="muted">(if requesting a spot)</span>
+    <label>Confirmation event <span class="muted">(if requesting a spot)</span>
       <select name="event" id="event">
         <option value="">None</option>
         {%- for e in events %}
@@ -39,7 +39,12 @@ lead: Questions about registration, appraisals or a registered dog? Send us a me
   <aside class="contact-aside">
     <img class="seal" src="/assets/img/mia-seal-dark.png" alt="Molosser International Association seal, established 2020" width="220" height="220">
     <div><span class="label">Email</span><a href="mailto:{{ site.email.info }}">{{ site.email.info }}</a></div>
-    <div><span class="label">Phone</span><span>{{ site.phone }}</span><span class="muted small">{{ site.hours }}</span></div>
+    {%- if site.phone %}
+    <div><span class="label">Phone</span><span>{{ site.phone }}</span></div>
+    {%- endif %}
+    {%- if site.address %}
+    <div><span class="label">Mailing address</span><span>{{ site.address }}</span></div>
+    {%- endif %}
     <p class="note">Reporting an ethics concern? Email <a href="mailto:{{ site.email.ethics }}">{{ site.email.ethics }}</a>, and see how complaints are handled in the <a href="/code-of-ethics/">Code of Ethics</a>.</p>
   </aside>
 </div>
