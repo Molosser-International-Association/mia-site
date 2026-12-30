@@ -24,7 +24,7 @@ npm run build    # writes the site to _site/
 | `src/_data/breeds.json` | Breeds shown on Home and Breeds: name, blurb, photo |
 | `src/_data/events.json` | Confirmation events (example dates for now) |
 | `src/breeds/*.md` | One Markdown file per breed standard |
-| `src/code-of-ethics/index.md` | Code of Ethics (Markdown) |
+| `drafts/code-of-ethics.md` | Code of Ethics draft, off the site for now (not built) |
 | `src/*/index.njk` | The other pages |
 | `src/_includes/layouts/` | `base` (every page), `page` (dark title band), `breed` (standard pages) |
 | `src/_includes/partials/` | Header and footer |
