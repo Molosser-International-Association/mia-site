@@ -1,0 +1,90 @@
+---
+layout: layouts/page.njk
+title: Confirmation
+description: At an MIA confirmation, a dog is measured and scored against the official standard for its breed.
+lead: A confirmation shows how closely a dog matches its breed. An MIA evaluator measures the dog and scores it against the official breed standard.
+---
+<p class="detail-line">Open to Boerboels, Cane Corsos and Presa Canarios at least {{ site.rules.minConfirmationAge }} old · Pass score {{ site.rules.passScore }}%</p>
+
+<section class="block">
+  <div class="heading-row">
+    <h2>Upcoming confirmation events</h2>
+    <span class="muted">Example dates · {{ site.fees.confirmation }} per dog</span>
+  </div>
+  <ul class="events">
+    {%- for e in events %}
+    <li class="event">
+      <div class="event-date"><span>{{ e.date | monthShort }}</span><strong>{{ e.date | dayNum }}</strong></div>
+      <div class="event-info">
+        <h3>{{ e.state }} confirmation day</h3>
+        <p>{{ e.date | longDate }} · {{ e.venue }}</p>
+      </div>
+      <span class="muted">{{ e.spots }} spots</span>
+      {%- if e.signupUrl %}
+      <a class="button" href="{{ e.signupUrl }}">Sign up</a>
+      {%- else %}
+      <a class="button" href="/contact/?event={{ e.date }}">Request a spot</a>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="block two-col">
+  <div>
+    <h2>How confirmation day works</h2>
+    <p class="muted">Each confirmation takes about [45] minutes per dog.</p>
+    <ol class="numbered">
+      <li><strong>Check-in.</strong> We scan the microchip and check your paperwork.</li>
+      <li><strong>Measurements.</strong> Height at the withers, weight and [other measurements].</li>
+      <li><strong>Standing evaluation.</strong> Head, bite, body and structure. Your dog must accept handling.</li>
+      <li><strong>Movement.</strong> You walk and trot your dog so the evaluator can assess gait.</li>
+      <li><strong>Temperament.</strong> How the dog responds to people, handling and its surroundings.</li>
+      <li><strong>Scoring.</strong> Each section is scored against the <a href="/breeds/">official standard for the breed</a>.</li>
+    </ol>
+  </div>
+  <div>
+    <div class="card">
+      <h3>What to bring</h3>
+      <ul>
+        <li>Your booking confirmation</li>
+        <li>Your dog's registration papers, if it has them</li>
+        <li>Secure leash and flat collar; no prong or electronic collars</li>
+        <li>Proof of current rabies vaccination</li>
+        <li>Health test results, if you have them</li>
+        <li>Water and a crate or shade for waiting</li>
+      </ul>
+    </div>
+    <p class="note"><strong>Before the day:</strong> practice standing your dog still, letting a stranger handle the mouth and body, and trotting on a loose leash. Females in season [may / may not] attend.</p>
+  </div>
+</section>
+
+<section class="block" id="no-papers">
+  <h2>Dogs without papers</h2>
+  <p>Passing a confirmation is how a dog without papers joins the registry. It takes the same confirmation as any other dog, plus a few extra steps.</p>
+  <ol class="numbered">
+    <li><strong>Age and identity.</strong> The dog is at least {{ site.rules.minConfirmationAge }} old and microchipped. MIA takes a DNA sample at the event.</li>
+    <li><strong>Background.</strong> Tell us what you know about the dog's parents and where it came from, and send a breed DNA panel. The panel helps us spot mixed ancestry; it doesn't decide the result by itself.</li>
+    <li><strong>Confirmation.</strong> The dog is scored against the official breed standard. A disqualifying fault means it does not pass, whatever its score.</li>
+    <li><strong>Result.</strong> A dog that passes is registered as Foundation. A dog that doesn't pass can try once more, no sooner than [6 months] later.</li>
+    <li><strong>Before breeding.</strong> Final hip and elbow results must be on file before any litter can be registered.</li>
+  </ol>
+  <p class="muted">Foundation entry closes on [DATE]. Descendants become Pedigreed after {{ site.rules.gradedGenerations }} generations.</p>
+</section>
+
+<section class="block two-col">
+  <div>
+    <h2>After the confirmation</h2>
+    <dl class="pairs">
+      <div><dt>Results</dt><dd>Full scoresheet, measurements and notes within [N] days.</dd></div>
+      <div><dt>Passing dogs</dt><dd>The confirmation is added to the dog's MIA record.</dd></div>
+      <div><dt>Public record</dt><dd>Shows that the dog is confirmed and the date, not its scores.</dd></div>
+      <div><dt>Below the pass score</dt><dd>The dog can be scored again, no sooner than [6 months] later.</dd></div>
+      <div><dt>Questions or disputes</dt><dd>Contact <a href="mailto:{{ site.email.registry }}">{{ site.email.registry }}</a> within [30] days. Conduct concerns fall under the <a href="/code-of-ethics/">Code of Ethics</a>.</dd></div>
+    </dl>
+  </div>
+  <div>
+    <h2>Can't make an event?</h2>
+    <div class="card"><h3>Request an event</h3><p>Have [5] or more dogs to confirm in your area? <a href="/contact/">Contact us</a> about hosting a confirmation day.</p></div>
+  </div>
+</section>
