@@ -13,8 +13,8 @@
     "ethics": "ethics@molosserinternational.org"
   },
   "turnstileSiteKey": "0x4AAAAAAHH_WGmOdlXizkBU",
-  "phone": "",
-  "address": "",
+  "phone": "[PHONE]",
+  "hours": "[Hours, e.g. Mon–Fri, 9am–5pm ET]",
   "social": [],
 
   "portal": {
@@ -27,7 +27,7 @@
     { "label": "Home", "url": "/" },
     { "label": "Registration", "url": "/registration/" },
     { "label": "Breeds", "url": "/breeds/" },
-    { "label": "Confirmation", "url": "/confirmation/" },
+    { "label": "Appraisal", "url": "/appraisal/" },
     { "label": "About", "url": "/about/" },
     { "label": "Contact", "url": "/contact/" }
   ],
@@ -35,15 +35,16 @@
   "fees": {
     "litter": "[FEE]",
     "individual": "[FEE]",
-    "dualRegistration": "[FEE]",
-    "confirmation": "[FEE]",
+    "transfer": "[FEE]",
+    "appraisal": "[FEE]",
     "pedigree": "[FEE]",
     "ownershipTransfer": "[FEE]"
   },
 
   "rules": {
     "passScore": "[PASS SCORE]",
-    "gradedGenerations": "3",
-    "minConfirmationAge": "18 months"
+    "gradedGenerations": "[N]",
+    "foundationWindowCloses": "[DATE]",
+    "minAppraisalAge": "[MIN AGE]"
   }
 }

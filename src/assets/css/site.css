@@ -229,7 +229,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .hero-text .lead { font-size: 19px; color: var(--text-on-dark-muted); max-width: 560px; }
 .hero-image { flex: 1 1 420px; min-width: 0; height: 480px; object-fit: cover; border-radius: 6px; }
 
-/* ---------- Confirmation events ---------- */
+/* ---------- Appraisal events ---------- */
 .events { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .event { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
 .event-date { flex: 0 0 76px; display: flex; flex-direction: column; align-items: center; border-right: 1px solid var(--border); padding-right: 20px; }
@@ -241,6 +241,10 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 
 /* ---------- About ---------- */
 .seal { width: 280px; max-width: 100%; margin-top: 28px; }
+.person { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
+.person-photo { width: 200px; height: 240px; background: var(--stone); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; color: var(--text-muted); }
+.person h3 { font-size: 32px; margin-bottom: 4px; }
+.person-role { color: var(--brass-text); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; font-size: 14px; }
 
 /* ---------- Contact ---------- */
 .contact { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }

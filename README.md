@@ -22,7 +22,7 @@ npm run build    # writes the site to _site/
 | --- | --- |
 | `src/_data/site.json` | **Family decisions in one place:** name, founding year, emails, fees, rules (pass score, generations), nav, portal link |
 | `src/_data/breeds.json` | Breeds shown on Home and Breeds: name, blurb, photo |
-| `src/_data/events.json` | Confirmation events (example dates for now) |
+| `src/_data/events.json` | Appraisal events (example dates for now) |
 | `src/breeds/*.md` | One Markdown file per breed standard |
 | `src/code-of-ethics/index.md` | Code of Ethics (Markdown) |
 | `src/*/index.njk` | The other pages |
@@ -35,7 +35,6 @@ npm run build    # writes the site to _site/
 ## Editing content
 
 - **A fee, email or rule changed:** edit `src/_data/site.json`.
-- **Phone or mailing address:** fill in `phone` or `address` in `src/_data/site.json`. Each stays hidden on the Contact page while it is empty.
 - **Add a breed:** add an entry to `src/_data/breeds.json`, a photo in `src/assets/img/breeds/`, and a `src/breeds/<slug>.md` file.
 - **Bracketed text like `[FEE]`** is a placeholder still waiting on a family decision. Search the repo for `[` before launch.
 

@@ -4,7 +4,7 @@
 // Nothing is stored.
 
 const LIMITS = { name: 100, email: 200, topic: 60, event: 120, registration: 40, message: 5000 };
-const TOPICS = ["Registration", "Confirmation events", "Verifying a dog", "Ethics concern", "Other"];
+const TOPICS = ["Registration", "Appraisal events", "Verifying a dog", "Ethics concern", "Other"];
 const EMAIL_RE = /^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/;
 
 export default {

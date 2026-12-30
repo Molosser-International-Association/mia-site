@@ -1,8 +1,8 @@
 ---
 layout: layouts/page.njk
 title: Registration
-description: Register a litter or a pup, or dual register a dog that already has papers, with the Molosser International Association.
-lead: Register a litter or a pup, or dual register a dog that already has papers from another registry. Applications are filed and tracked in the MIA registry portal.
+description: Register a litter, a dog from another registry, or a dog without papers with the Molosser International Association.
+lead: Register a litter, a dog from another registry, or a dog without papers. Applications are filed and tracked in the MIA registry portal.
 ---
 <section class="block">
   <h2>Services and fees</h2>
@@ -10,8 +10,8 @@ lead: Register a litter or a pup, or dual register a dog that already has papers
   <div class="service-grid">
     <article class="card"><h3>Litter registration</h3><p class="fee">{{ site.fees.litter }}</p><p>Both parents must be MIA-registered. Includes a registration slip for every pup.</p></article>
     <article class="card"><h3>Individual registration</h3><p class="fee">{{ site.fees.individual }}</p><p>For a pup from an MIA litter, using the slip from the breeder.</p></article>
-    <article class="card"><h3>Dual registration</h3><p class="fee">{{ site.fees.dualRegistration }}</p><p>For dogs already registered elsewhere. Your dog keeps its current registration and gains an MIA one.</p></article>
-    <article class="card"><h3>Confirmation</h3><p class="fee">{{ site.fees.confirmation }}</p><p>Have your dog scored against the official breed standard. <a href="/confirmation/">How it works</a></p></article>
+    <article class="card"><h3>Transfer from another registry</h3><p class="fee">{{ site.fees.transfer }}</p><p>For dogs already registered with an accepted registry.</p></article>
+    <article class="card"><h3>Registration by appraisal</h3><p class="fee">{{ site.fees.appraisal }}</p><p>For dogs without papers. Registered as Foundation if they pass. <a href="/appraisal/">How it works</a></p></article>
     <article class="card"><h3>Certified pedigree</h3><p class="fee">{{ site.fees.pedigree }}</p><p>A certified, DNA-backed multi-generation pedigree for any MIA dog.</p></article>
     <article class="card"><h3>Ownership transfer</h3><p class="fee">{{ site.fees.ownershipTransfer }}</p><p>Move a registered dog to its new owner.</p></article>
   </div>
@@ -22,7 +22,6 @@ lead: Register a litter or a pup, or dual register a dog that already has papers
     <h2>What you'll need</h2>
     <ul class="checklist">
       <li>Registration numbers for the sire and dam (litters)</li>
-      <li>Original papers from the other registry (dual registration)</li>
       <li>Clear photos: head, front, side and rear</li>
       <li>Microchip number</li>
       <li>DNA profile from an accepted lab</li>
@@ -44,7 +43,7 @@ lead: Register a litter or a pup, or dual register a dog that already has papers
   <div class="status-grid">
     <div class="status status--pedigreed"><span>Pedigreed</span><p>Fully documented, DNA-verified parentage.</p></div>
     <div class="status status--graded"><span>Graded</span><p>A descendant of Foundation stock. Moves up one step each generation and becomes Pedigreed after {{ site.rules.gradedGenerations }} generations.</p></div>
-    <div class="status status--foundation"><span>Foundation</span><p>A dog without papers that passed an MIA <a href="/confirmation/">confirmation</a>.</p></div>
+    <div class="status status--foundation"><span>Foundation</span><p>A dog without papers, registered by passing an MIA appraisal. <a href="/appraisal/">How appraisal works</a></p></div>
   </div>
 </section>
 
@@ -55,10 +54,8 @@ lead: Register a litter or a pup, or dual register a dog that already has papers
     <p><a href="/breeds/">Read the breed standards &rarr;</a></p>
   </div>
   <div>
-    <h2>Already registered elsewhere?</h2>
-    <p>MIA offers dual registration, not transfers. Your dog stays registered with [accepted registries] and is registered with MIA as well. You'll need its original papers, a three-generation pedigree and a DNA profile.</p>
-    <h3>No papers?</h3>
-    <p>A dog without papers can join as a Foundation dog by passing an MIA confirmation. <a href="/confirmation/#no-papers">See what's required</a></p>
+    <h2>Transfers from other registries</h2>
+    <p>Dogs registered with [accepted registries] can transfer to MIA with their certificate, a three-generation pedigree and a DNA profile.</p>
   </div>
 </section>
 
