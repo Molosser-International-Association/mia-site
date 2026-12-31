@@ -22,6 +22,8 @@
   //   TURNSTILE_SECRET  the Turnstile widget's secret key
   //   CONTACT_TO        the verified MIA inbox that receives form messages
   "observability": { "enabled": true },
-  // Free *.workers.dev test address. Turn off once the real domain is connected.
-  "workers_dev": true
+  // The site is served only at molosserinternational.org, a custom domain added in the
+  // Cloudflare dashboard. The *.workers.dev test and preview addresses stay off.
+  "workers_dev": false,
+  "preview_urls": false
 }
